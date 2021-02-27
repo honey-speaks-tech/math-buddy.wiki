@@ -9,11 +9,27 @@
 * sfml - Simple and Fast Multimedia Library. SFML provides a simple interface to the various components of your PC - System, window, graphics, audio and network.
 * ccmake - The ccmake executable is the CMake curses interface. Project configuration settings may be specified interactively through this GUI.
 
+### Lessons learned
+---
+* Conan
+  - Conan has a conan-center where packages could be searched.
+  - conanfile.txt list dependencies for the project, build system and import section.
+* ccmake
+  - Interactive cmake configuration using ncurses based GUI in Linux.
+  ```shell  
+     # opens interactive cmake UI
+     ccmake -S . -B ./build
+     # select the options as you need
+     # press c to configure
+  ```
 ### Issues faced
 ---
 * ccmake installation
   - cmake-ncurses-gui installation failing due to unmet dependencies when used with sudo apt-get install
   - Referred https://apt.kitware.com/ and updated.
   - cmake-ncurses-gui worked like a charm.
+
+* Missing dependent packages while configuring
+  - Install dependent packages using apt.
 
 
