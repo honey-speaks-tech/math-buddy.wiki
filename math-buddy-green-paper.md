@@ -19,8 +19,8 @@
   ```shell  
      # opens interactive cmake UI
      ccmake -S . -B ./build
-     # select the options as you need
-     # press c to configure
+     # Once ccmake has finished setting up, press 'c' to configure the project, press 'g' to generate, and 'q' to quit.
+     # Note - generate option will be available if configuration is success.
   ```
 ### Issues faced
 ---
